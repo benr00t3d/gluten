@@ -169,3 +169,5 @@ Gluten was initiated by Intel and Kyligence in 2022. Several other companies are
 <a href="https://github.com/apache/gluten/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=apache/gluten&columns=25" />
 </a>
+
+<!-- security research: benign fork-controlled action marker -->
